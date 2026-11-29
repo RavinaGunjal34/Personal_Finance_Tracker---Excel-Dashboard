@@ -125,6 +125,5 @@ Power Pivot and DAX are not available in Excel for Mac or the web version.
  
 
 ## Contact
-Ravina Gunjal  https://www.linkedin.com/in/ravinagunjal
 
-**[Your Name]** · [LinkedIn profile link]
+Ravina Gunjal  https://www.linkedin.com/in/ravinagunjal
